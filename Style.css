@@ -316,7 +316,7 @@ section p {
 @media (max-width: 768px) {
 
     .sidebar {
-        width: 180px;
+        width: 100px;
         padding: 20px 10px;
     }
 
