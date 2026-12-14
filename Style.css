@@ -362,23 +362,23 @@ section p {
     }
 
     .sidebar nav {
-        display: flex;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
         width: 100%;
-        justify-content: center;
-        gap: 4px;
-        overflow-x: auto;
+        gap: 2px;
     }
 
     .sidebar nav a {
-        flex: 0 0 auto;
         margin: 0;
-        padding: 9px 10px;
-        font-size: 14px;
+        padding: 9px 2px;
+        font-size: clamp(10px, 3vw, 13px);
+        text-align: center;
+        white-space: nowrap;
     }
 
     .main-content {
         margin-left: 0;
-        padding: 120px 12px 12px;
+        padding: 120px 0 0;
     }
 
     section {
@@ -404,6 +404,18 @@ section p {
         padding: 18px;
     }
 
+    .home-buttons {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .home-buttons a,
+    .resume-btn {
+        width: 100%;
+        text-align: center;
+    }
+
     .backGroundimg {
         width: min(90vw, 400px);
         height: min(90vw, 400px);
@@ -415,17 +427,12 @@ section p {
         padding: 6px 8px;
     }
 
-    .sidebar nav {
-        justify-content: flex-start;
-    }
-
     .sidebar nav a {
-        padding: 8px;
-        font-size: 13px;
+        padding: 8px 1px;
     }
 
     .main-content {
-        padding: 120px 8px 8px;
+        padding: 120px 0 0;
     }
 
     section {
