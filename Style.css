@@ -63,7 +63,7 @@ section h1 {
 section p {
     font-size: 18px;
     line-height: 1.8;
-    color: #536779;
+    color: #C9D8E5;
 }
 
 .highlight {
@@ -115,6 +115,7 @@ section p {
 .about-content h2 {
     font-size: 32px;
     margin-bottom: 10px;
+    color: #243447;
 }
 
 .about-content h4 {
@@ -125,6 +126,7 @@ section p {
 .about-content p {
     font-size: 16px;
     margin-bottom: 18px;
+    color: #536779;
 }
 
 .about-details {
@@ -190,15 +192,18 @@ section p {
 .project-card h2 {
     font-size: 24px;
     margin: 15px 0;
+    color: #243447;
 }
 
 .project-card p {
     font-size: 15px;
+    color: #536779;
 }
 
 .project-card h4 {
     font-size: 16px;
     margin: 20px 0 10px;
+    color: #243447;
 }
 
 .project-card ul {
@@ -337,7 +342,7 @@ section p {
     }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1200px) {
 
     .sidebar {
         width: 100%;
@@ -391,6 +396,15 @@ section p {
         font-size: clamp(26px, 7vw, 34px);
     }
 
+    section h2 {
+        font-size: clamp(20px, 5vw, 26px);
+    }
+
+    section p {
+        font-size: clamp(15px, 3.8vw, 17px);
+        line-height: 1.65;
+    }
+
     .about-content {
         padding: 22px;
     }
@@ -414,6 +428,17 @@ section p {
     .resume-btn {
         width: 100%;
         text-align: center;
+    }
+
+    .home-buttons a {
+        padding: 12px 8px;
+        font-size: clamp(13px, 3.8vw, 16px);
+        line-height: 1.35;
+    }
+
+    .project-card h2 {
+        font-size: clamp(19px, 5vw, 24px);
+        line-height: 1.25;
     }
 
     .backGroundimg {
@@ -445,10 +470,6 @@ section p {
 
     .project-card {
         padding: 18px;
-    }
-
-    .home-buttons a {
-        padding: 12px 16px;
     }
 
     .contact-card {
